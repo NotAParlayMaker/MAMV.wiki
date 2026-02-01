@@ -1,0 +1,1 @@
+MMV is an open-source platform for accountability for AI outputs. It produces verifiable “receipts” for model responses by running structured verification workflows (multi-model cross-checks, scoring, and evidence bundling) and anchoring commitments onchain.
